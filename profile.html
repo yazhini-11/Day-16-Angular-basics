@@ -1,0 +1,20 @@
+﻿<div class="card">
+  <h2>Employee Profile</h2>
+
+  <!-- Property binding -->
+  <img [src]="imageUrl" [alt]="name" />
+
+  <!-- Interpolation -->
+  <h3>{{ name }}</h3>
+  <p>{{ role }}, {{ department }} department</p>
+  <p>Likes: {{ likes }}</p>
+
+  <!-- Event binding -->
+  <button (click)="changeImage()">Change image</button>
+  <button (click)="addLike()">Like</button>
+
+  <!-- Two-way binding -->
+  <label>Name <input [(ngModel)]="name" /></label>
+  <label>Role <input [(ngModel)]="role" /></label>
+  <label>Department <input [(ngModel)]="department" /></label>
+</div>
